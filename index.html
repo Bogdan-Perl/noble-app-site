@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noble: Learn World History</title>
+<link rel="canonical" href="https://noble-app.com/">
+<meta name="description" content="Finally understand all of world history, from the first cities to the fall of the Berlin Wall, in five-minute illustrated stories. Free on iPhone.">
+<meta name="theme-color" content="#2C4744">
+<meta name="apple-itunes-app" content="app-id=6768127748">
+<meta property="og:title" content="Noble: Learn World History">
+<meta property="og:description" content="Screen time, well spent. Finally understand all of world history, five minutes at a time. Free on iPhone.">
+<meta property="og:image" content="https://noble-app.com/img/og.jpg">
+<meta property="og:url" content="https://noble-app.com/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<script>
+// Split test (Bogdan, 2026-12-01): each visitor gets page A (the original one-screen page) or B
+// (timeline first, big screenshots, a sticky App Store bar), 50/50, and keeps it on later visits.
+// ?v=a or ?v=b previews one version without changing the visitor's own assignment.
+(function () {
+  var v = "a";
+  try {
+    var f = new URLSearchParams(location.search).get("v");
+    if (f === "a" || f === "b") { v = f; }
+    else {
+      v = localStorage.getItem("noble_lp_v");
+      if (v !== "a" && v !== "b") { v = Math.random() < 0.5 ? "a" : "b"; localStorage.setItem("noble_lp_v", v); }
+    }
+  } catch (e) {}
+  document.documentElement.setAttribute("data-v", v);
+})();
+</script>
+<style>
+  :root { --teal: #2C4744; --teal-deep: #1B2D2B; --gold: #E2BE62; --cream: #F6EFD9; }
+  * { box-sizing: border-box; }
+  html { background: var(--teal-deep); }
+  body {
+    margin: 0;
+    background: linear-gradient(180deg, var(--teal) 0%, var(--teal-deep) 100%);
+    color: var(--cream); text-align: center;
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; letter-spacing: .03em; opacity: .9; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,.35); }
+  h1, h2 { font-family: ui-serif, "New York", Georgia, "Times New Roman", serif; font-weight: 700; }
+  h1 em, h2 em { font-style: normal; color: var(--gold); }
+  .badge { display: inline-block; line-height: 0; }
+  footer { font-size: 12px; opacity: .7; }
+  footer a { color: var(--cream); }
+
+  /* ---- Page A: the original page, unchanged (everything on one screen) ---- */
+  html[data-v="a"], html[data-v="a"] body { height: 100%; }
+  html[data-v="a"] body {
+    display: flex; flex-direction: column;
+    min-height: 100vh; min-height: 100svh;
+    padding: calc(18px + env(safe-area-inset-top)) 18px calc(10px + env(safe-area-inset-bottom));
+  }
+  .va-top { flex: 0 0 auto; }
+  .va-top h1 { font-size: clamp(30px, 8.5vw, 46px); line-height: 1.05; margin: 14px 0 10px; }
+  .va-top .lede { max-width: 26em; margin: 0 auto 16px; font-size: 15px; opacity: .9; }
+  .va-top .badge img { height: 54px; width: auto; }
+  .va-top .free { margin: 8px 0 0; font-size: 13px; opacity: .75; }
+  /* Three screenshots side by side, each as large as the space allows:
+     a third of the width, or the free height (screenshots are 1320x2868). */
+  .shots {
+    flex: 1 1 auto; min-height: 0; display: flex; justify-content: center; align-items: center;
+    gap: 10px; padding-top: 16px; container-type: size;
+  }
+  .shots img {
+    width: min(calc((100cqw - 20px) / 3), calc(100cqh * 0.4602), 200px); height: auto;
+    border-radius: 12px; box-shadow: 0 8px 22px rgba(0,0,0,.35);
+  }
+  html[data-v="a"] footer { flex: 0 0 auto; padding-top: 10px; }
+
+  /* ---- Page B: the ad's promise first, the timeline big, a sticky App Store bar ---- */
+  html[data-v="b"] body { padding: calc(14px + env(safe-area-inset-top)) 0 calc(96px + env(safe-area-inset-bottom)); }
+  .vb-hero { padding: 0 20px; }
+  .vb-hero h1 { font-size: clamp(32px, 9vw, 46px); line-height: 1.06; margin: 14px 0 10px; }
+  .vb-hero .sub { max-width: 23em; margin: 0 auto 16px; font-size: 16px; opacity: .92; }
+  .vb .badge img { height: 56px; width: auto; }
+  .vb .facts { margin: 10px 0 0; font-size: 13px; opacity: .78; letter-spacing: .01em; }
+  .vb .shot {
+    display: block; width: min(80vw, 340px); height: auto; aspect-ratio: 780 / 1695; margin: 0 auto;
+    border-radius: 22px; box-shadow: 0 16px 36px rgba(0,0,0,.45); background: #EFE6CC;
+  }
+  .vb .hero-shot { margin-top: 24px; }
+  .vb section { padding: 52px 20px 0; }
+  .vb h2 { font-size: clamp(24px, 6.6vw, 32px); line-height: 1.12; margin: 0 0 8px; }
+  .vb section p { max-width: 23em; margin: 0 auto 20px; font-size: 15px; opacity: .86; }
+  .vb .end { padding: 60px 20px 0; }
+  .vb .end h2 { margin-bottom: 18px; }
+  .vb footer { padding: 40px 0 0; }
+  .sticky {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(27, 45, 43, .94); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(226, 190, 98, .25);
+    transform: translateY(110%); transition: transform .25s ease;
+  }
+  .sticky.on { transform: none; }
+  .sticky .icon { width: 38px; height: 38px; border-radius: 9px; }
+  .sticky .label { text-align: left; font-size: 13px; line-height: 1.25; }
+  .sticky .label b { display: block; font-size: 15px; }
+  .sticky .badge img { height: 44px; width: auto; }
+</style>
+</head>
+<body>
+<template id="tpl-a">
+<div class="va-top">
+  <div class="brand"><img src="img/icon.png" alt="" width="40" height="40">Noble: Learn World History</div>
+  <h1>Screen time,<br><em>well spent.</em></h1>
+  <p class="lede">Finally understand how all of world history fits together, from the first cities to the fall of the Berlin Wall, one five-minute story at a time.</p>
+  <a class="badge store-link" data-pos="hero" href="https://apps.apple.com/app/id6768127748">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+  </a>
+  <p class="free">Free on iPhone</p>
+</div>
+
+<div class="shots" aria-label="App screenshots">
+  <img src="img/01-timeline.jpg" alt="The timeline of lessons in Noble">
+  <img src="img/02-lesson.jpg" alt="A painted lesson page">
+  <img src="img/03-questions.jpg" alt="Quick questions that reinforce what you learned">
+</div>
+
+<footer>
+  <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/support/">Support</a>
+</footer>
+</template>
+
+<template id="tpl-b">
+<div class="vb">
+  <div class="vb-hero">
+    <div class="brand"><img src="img/icon.png" alt="" width="40" height="40">Noble: Learn World History</div>
+    <h1>Like Duolingo,<br><em>but for history.</em></h1>
+    <p class="sub">All of history on one timeline. Five-minute illustrated stories, from the first cities to the fall of the Berlin Wall.</p>
+    <a class="badge store-link" id="hero-badge" data-pos="hero" href="https://apps.apple.com/app/id6768127748">
+      <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+    </a>
+    <p class="facts">130+ illustrated lessons &middot; 5 minutes a day</p>
+    <img class="shot hero-shot" src="img/b/timeline.jpg" width="780" height="1695" alt="Noble's timeline of history, starting with the first cities">
+  </div>
+
+  <section>
+    <h2>Every lesson is a story,<br><em>with its own painting</em></h2>
+    <p>Short, plain-English stories you actually want to finish.</p>
+    <img class="shot" src="img/b/painting.jpg" width="780" height="1695" loading="lazy" alt="A lesson page with its painting">
+  </section>
+
+  <section>
+    <h2>Too tired to read?<br><em>Hear it read aloud.</em></h2>
+    <p>A narrator can read each page to you.</p>
+    <img class="shot" src="img/b/narration.jpg" width="780" height="1695" loading="lazy" alt="A lesson being read aloud">
+  </section>
+
+  <section>
+    <h2>Quick questions<br><em>so it sticks</em></h2>
+    <p>A few questions after each story, so you remember what you read.</p>
+    <img class="shot" src="img/b/questions.jpg" width="780" height="1695" loading="lazy" alt="Putting events in order after a lesson">
+  </section>
+
+  <section>
+    <h2>Collect a painting<br><em>for every lesson</em></h2>
+    <p>Finish a lesson and its painting goes up in your own museum.</p>
+    <img class="shot" src="img/b/museum.jpg" width="780" height="1695" loading="lazy" alt="The museum of collected paintings">
+  </section>
+
+  <section>
+    <h2>From the first cities<br><em>to the fall of the Berlin Wall</em></h2>
+    <p>130+ lessons in order, so it all finally fits together.</p>
+    <img class="shot" src="img/b/timeline-end.jpg" width="780" height="1695" loading="lazy" alt="The end of the timeline: the Cuban Missile Crisis and the fall of the Berlin Wall">
+  </section>
+
+  <div class="end" id="end">
+    <h2>Screen time,<br><em>well spent.</em></h2>
+    <a class="badge store-link" data-pos="end" href="https://apps.apple.com/app/id6768127748">
+      <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" loading="lazy">
+    </a>
+  </div>
+
+  <footer>
+    <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/support/">Support</a>
+  </footer>
+
+  <div class="sticky" id="sticky" aria-hidden="true">
+    <img class="icon" src="img/icon.png" alt="" width="38" height="38">
+    <div class="label"><b>Noble</b>History, 5 minutes a day</div>
+    <a class="badge store-link" data-pos="sticky" href="https://apps.apple.com/app/id6768127748" tabindex="-1">
+      <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+    </a>
+  </div>
+</div>
+</template>
+
+<noscript><p style="padding:40px 20px"><a href="https://apps.apple.com/app/id6768127748" style="color:#E2BE62">Noble: Learn World History on the App Store</a></p></noscript>
+
+<script>
+(function () {
+  var v = document.documentElement.getAttribute("data-v") === "b" ? "b" : "a";
+  document.body.prepend(document.getElementById("tpl-" + v).content.cloneNode(true));
+
+  // B only: the bottom App Store bar slides in once the top button has scrolled away, and hides at the end.
+  var sticky = document.getElementById("sticky"), hero = document.getElementById("hero-badge"), end = document.getElementById("end");
+  if (sticky && hero && end && "IntersectionObserver" in window) {
+    var heroGone = false, endSeen = false;
+    var update = function () { var on = heroGone && !endSeen; sticky.classList.toggle("on", on); sticky.setAttribute("aria-hidden", on ? "false" : "true"); };
+    new IntersectionObserver(function (es) { es.forEach(function (e) { heroGone = !e.isIntersecting && e.boundingClientRect.top < 0; }); update(); }).observe(hero);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { endSeen = e.isIntersecting; }); update(); }).observe(end);
+  }
+
+  // Filled in on launch day: the App Store Connect provider token (pt) and the Meta Pixel id.
+  var PROVIDER_TOKEN = "128888572";
+  var PIXEL_ID = "2065784714137116";
+  var APP_ID = "6768127748";
+  var GA_ID = "G-5CXQEXEQEJ";
+
+  // Each ad opens this page as ...?c=<token>; the token becomes the App Store campaign (ct)
+  // so App Store Connect can count downloads per ad concept.
+  var c = "web";
+  try {
+    var q = new URLSearchParams(location.search).get("c");
+    if (q && /^[a-z0-9_]{1,30}$/.test(q)) c = q;
+  } catch (e) {}
+
+  var storeURL = PROVIDER_TOKEN
+    ? "https://apps.apple.com/app/apple-store/id" + APP_ID + "?pt=" + encodeURIComponent(PROVIDER_TOKEN) + "&ct=" + encodeURIComponent(c) + "&mt=8"
+    : "https://apps.apple.com/app/id" + APP_ID;
+
+  // Bogdan's own devices: open the page once with ?me=1 and that browser is never counted again
+  // (?me=0 turns counting back on). Skips both Google Analytics and the Meta Pixel.
+  var me = false;
+  try {
+    var m = new URLSearchParams(location.search).get("me");
+    if (m === "1") localStorage.setItem("noble_me", "1");
+    if (m === "0") localStorage.removeItem("noble_me");
+    me = localStorage.getItem("noble_me") === "1";
+  } catch (e) {}
+  // Claude's checks never count either: a copy of the page served anywhere but the live site
+  // (localhost previews) or a visit tagged ?c=claude_... sends nothing to Google or Meta.
+  if (location.hostname !== "noble-app.com" || c.indexOf("claude_") === 0) me = true;
+  if (me) { PIXEL_ID = ""; GA_ID = ""; }
+
+  // Google Analytics (stream "Noble landing page" in the noble-93757 property). The ad token becomes the
+  // campaign: org_* = profile links in organic posts (org_social/org_instagram = Instagram bio,
+  // org_facebook = Facebook Page), anything else = Meta ads. The page version (lp_a / lp_b) goes in
+  // utm_content ("Session manual ad content") and in the user property lp_variant.
+  if (GA_ID) {
+    var s = document.createElement('script'); s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('set', 'user_properties', { lp_variant: v });
+    // Google's automatic page_view never carries lp_variant (checked 2026-12-01 with the hits captured
+    // and blocked), so every visit also sends an lp_view event with it: visitors per version = lp_view
+    // by "Landing page version", taps per version = app_store_click by the same.
+    var cfg = {};
+    if (c !== "web" && !/[?&]utm_/.test(location.search)) {
+      var organic = c.indexOf("org_") === 0;
+      var u = new URL(location.href);
+      // org_social = the Instagram bio link (older name); any other org_<site> tag names its own site
+      var site = (c === "org_social" || c === "org_instagram") ? "instagram" : c.slice(4);
+      u.searchParams.set("utm_source", organic ? site : "meta");
+      u.searchParams.set("utm_medium", organic ? "social" : "paid_social");
+      u.searchParams.set("utm_campaign", c);
+      u.searchParams.set("utm_content", "lp_" + v);
+      cfg.page_location = u.toString();
+    }
+    gtag('config', GA_ID, cfg);
+    gtag('event', 'lp_view', { lp_variant: v });
+  }
+
+  if (PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView', { lp_variant: v });
+  }
+
+  var links = document.querySelectorAll('.store-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = storeURL;
+    links[i].addEventListener('click', function () {
+      var pos = this.getAttribute('data-pos') || 'hero';
+      try { if (window.fbq) fbq('trackCustom', 'AppStoreClick', { campaign: c, lp_variant: v, position: pos }); } catch (e) {}
+      try { if (GA_ID && window.gtag) gtag('event', 'app_store_click', { campaign: c, lp_variant: v, position: pos }); } catch (e) {}
+    });
+  }
+})();
+</script>
+</body>
+</html>

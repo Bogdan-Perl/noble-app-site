@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Learn history with me on Noble</title>
+<meta name="description" content="A friend wants to learn history with you.">
+<meta name="theme-color" content="#2C4744">
+<meta name="robots" content="noindex">
+<!-- The letters after "#" stay in this browser: no other site is told where somebody came from -->
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Noble">
+<meta property="og:title" content="Learn history with me on Noble">
+<meta property="og:description" content="A friend wants to learn history with you.">
+<meta property="og:image" content="https://noble-app.com/i/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Noble's crown">
+<meta property="og:url" content="https://noble-app.com/i/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<script>
+(function () {
+  // The invite, without its letters ever being written on the page
+  function invite() {
+    var found = /^#([2-9A-Z]{10})$/i.exec(location.hash) || /[?&]c=([2-9A-Z]{10})(?:&|$)/i.exec(location.search);
+    return found ? found[1].toUpperCase() : null;
+  }
+  // An iPad says it's a Mac, but it has a touch screen
+  var isPhone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  document.documentElement.className = (isPhone ? "phone" : "elsewhere") + (invite() ? " whole" : "");
+
+  // Safari's own bar on top: with Noble on the phone its "Open" hands over this same invite
+  var bar = document.createElement("meta");
+  bar.name = "apple-itunes-app";
+  bar.content = "app-id=6768127748" + (invite() ? ", app-argument=https://bogdan-perl.github.io/i/#" + invite() : "");
+  document.head.appendChild(bar);
+
+  // Inside other apps (Instagram, Mail and so on) there is no such bar, and a web link stays in there
+  var waiting;
+  document.addEventListener("click", function (tap) {
+    if (tap.target.id !== "open" || !invite()) return;
+    location.href = "noble-friend:" + invite();
+    clearTimeout(waiting);
+    waiting = setTimeout(function () {
+      var stuck = document.getElementById("stuck");
+      stuck.className = "shown";
+      stuck.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }, 4000);
+  });
+  // Noble has come up over it, or they have gone somewhere else: then nothing is stuck, also when they come back
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) return;
+    clearTimeout(waiting);
+    document.getElementById("stuck").className = "";
+  });
+  // Another friend's link, opened in the page that is still there
+  addEventListener("hashchange", function () { location.reload(); });
+})();
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { background: #1B2D2B; }
+  /* On an iPhone the page follows the text size of its owner. Not in Safari on a Mac, where that size is too small */
+  @supports (font: -apple-system-body) and (-webkit-touch-callout: none) { html { font: -apple-system-body; } }
+  body {
+    margin: 0; min-height: 100vh; min-height: 100svh;
+    display: flex; flex-direction: column; align-items: center;
+    padding: calc(20px + env(safe-area-inset-top)) 20px calc(18px + env(safe-area-inset-bottom));
+    background: radial-gradient(120% 60% at 50% 30%, rgba(255, 214, 120, .22), transparent 70%), linear-gradient(180deg, #2C4744, #1B2D2B);
+    color: #F6EFD9; text-align: center;
+    font: 1.06rem/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%;
+  }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; max-width: 480px; }
+  .crown { width: min(40vw, 20vh, 180px); height: auto; position: relative; }
+  /* Not the filter for shadows: Safari cuts it off at the picture's edge, and a faint box shows */
+  .ground { width: min(40vw, 20vh, 180px); height: 22px; margin-top: -13px; background: radial-gradient(50% 50% at 50% 50%, rgba(0, 0, 0, .42), transparent); }
+  h1 { font: 700 clamp(27px, 7.6vw, 42px)/1.12 ui-serif, "New York", Georgia, "Times New Roman", serif; margin: 8px 0 10px; text-wrap: balance; }
+  p { margin: 0 0 20px; text-wrap: balance; }
+  .store {
+    display: block; width: 100%; max-width: 378px; padding: 16px 18px; border-radius: 16px;
+    background: #E2BE62; color: #1B2D2B; font-weight: 700; font-size: 1.06rem; text-decoration: none;
+    box-shadow: 0 5px 0 #A8842F, 0 14px 26px rgba(0, 0, 0, .28);
+  }
+  .store:active { transform: translateY(3px); box-shadow: 0 2px 0 #A8842F; }
+  .open {
+    display: block; width: 100%; max-width: 378px; margin: 0 auto; padding: 14px 18px; border-radius: 16px;
+    background: rgba(27, 45, 43, .55); color: #F6EFD9; border: 2px solid #E2BE62; font: inherit; font-weight: 700; cursor: pointer;
+  }
+  .open:active { background: rgba(226, 190, 98, .22); }
+  /* One page for three: an iPhone, an iPhone with a link that was cut off on its way, and everything else */
+  .on-phone, .again, .elsewhere .store, .elsewhere .cut { display: none; }
+  .phone.whole .on-phone { display: block; width: 100%; }
+  .phone.whole .cut { display: none; }
+  .elsewhere .again { display: block; }
+  .then { margin: 24px 0 10px; }
+  .or { margin: 12px 0 0; font-size: .94rem; opacity: .9; }
+  #stuck { display: none; margin: 14px 0 0; }
+  #stuck.shown { display: block; }
+  .box { margin: 0; padding: 16px 20px; border: 1px solid rgba(226, 190, 98, .45); border-radius: 16px; background: rgba(27, 45, 43, .55); }
+  .store + .box, .on-phone + .box { margin-top: 28px; }
+  footer { font-size: .8rem; opacity: .8; padding-top: 24px; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid #E2BE62; outline-offset: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="crown" src="crown.png" width="440" height="500" alt="">
+  <div class="ground"></div>
+  <h1>A friend wants to learn history with you</h1>
+  <p>Noble tells the story of the world, one short lesson at a time.</p>
+  <a class="store" href="https://apps.apple.com/app/id6768127748">Get Noble on the App Store</a>
+  <div class="on-phone">
+    <p class="then">Got the latest Noble? Come back and tap here:</p>
+    <button class="open" id="open" type="button">Open in Noble</button>
+    <div role="status"><p id="stuck">Nothing opened? Get the latest Noble first, or open this page in Safari.</p></div>
+    <p class="or">Or tap your friend's link again.</p>
+  </div>
+  <p class="box cut">Get Noble first. Then tap your friend's link again. If nothing happens, ask for a new one.</p>
+  <p class="box again">Open this link on your iPhone. That's where Noble lives.</p>
+</main>
+<footer>Noble is for iPhone. &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/support/">Support</a></footer>
+</body>
+</html>

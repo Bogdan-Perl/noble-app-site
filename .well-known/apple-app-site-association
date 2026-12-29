@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4Q93ULL78N.com.DonTech.Noble"],
+        "components": [
+          { "/": "/i", "comment": "An invite to be friends in Noble" },
+          { "/": "/i/*", "comment": "The same, with its slash" }
+        ]
+      }
+    ]
+  }
+}
