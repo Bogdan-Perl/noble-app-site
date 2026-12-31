@@ -20,7 +20,11 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="meta">For the Noble app &middot; Effective date: November 26, 2026 &middot; Updated: December 25, 2026 (what Meta is told about trials and purchases, analytics choice, email accounts)</p>
+<p class="meta">For the Noble app &middot; Effective date: November 26, 2026 &middot; Updated: December 30, 2026 (friends, your age for friends, age groups and children, ads, backups, deleting your data, the shop, your name in Noble)</p>
+
+<p><strong>This page is for Noble 2.1 and later.</strong> If your Noble is older, the
+   <a href="/privacy-2-0/">older policy</a> describes it until you update. Older versions have no friends.
+   What this page says about our daily backups counts for every version.</p>
 
 <p>This Privacy Policy explains what information the Noble app ("Noble", "we", "us")
 collects, how we use it, and the choices you have. By using Noble you agree to this policy.</p>
@@ -31,20 +35,22 @@ collects, how we use it, and the choices you have. By using Noble you agree to t
       name, email address, and a unique account identifier from your chosen sign-in
       provider (Sign in with Apple or Google Sign-In). If you use Sign in with Apple's
       private email relay, we only ever see the relay address. If you sign up with an
-      email address and password instead, we receive the email address; the password is
-      handled by Google Firebase and we never see it. You can also use Noble as a guest,
+      email address and password instead, we receive the email address; the password is handled by Google Firebase and we never see it. If you type a name for your
+      profile, it is saved with your account. Other players do not see it, unless you turn on friends. You can also use Noble as a guest,
       with only a random account identifier.</li>
   <li><strong>Learning data.</strong> Your progress through lessons and their questions, answers
-      and accuracy, streaks, XP, achievements, daily goals, and preferences you set
+      and accuracy, streaks, XP, achievements, daily goals, your coins and what you got with them, your
+      crown, your days in a timed event, and preferences you set
       (such as your theme, reminder time, and onboarding survey answers like your
       interests).</li>
+  <li><strong>Friends data.</strong> Only if you turn on friends. The section
+      <a href="#friends">Friends</a> below lists what we store and who sees it.</li>
   <li><strong>Purchase data.</strong> Your Noble Pro subscription status, free trials and
       purchase history, including coin packs. Payments are processed by Apple; we never
       receive or store your payment card details.</li>
   <li><strong>App usage data.</strong> How you use Noble, such as which screens you open and
       for how long, lessons and pages you read or listen to, questions you answer and
-      whether they were correct, onboarding steps and answers, streaks, coins, chests and
-      other rewards, settings you change, how you answer reminders, when the upgrade screen
+      whether they were correct, onboarding steps and answers, streaks, coins, chests and other rewards, what you look at and get in the shop, games you play, what you tap in friends (for example that you invited, blocked or reported somebody, never who), settings you change, how you answer reminders, when the upgrade screen
       is shown, trials and purchases, how each visit began and ended, and when something in
       the app fails. This comes with
       basic technical details: app version, device model, operating system, approximate
@@ -60,22 +66,32 @@ collects, how we use it, and the choices you have. By using Noble you agree to t
    Switzerland, Noble collects app usage data only after you say yes, in the consent message
    or in the app's settings. Until then, crash reports are not linked to your account and
    don't say which screen or lesson was open. Everywhere, you can turn app usage data off
-   or on at any time in <strong>Profile &rarr; Share Usage Data</strong>. While it is off, the
+   or on at any time in <strong>Profile &rarr; Settings &rarr; Share usage data</strong> (in older
+   versions of Noble, the settings are right in Profile). If Apple tells the app that
+   you are under 13, it is always off. The same goes if you say so yourself (see <a href="#age-for-friends">Your age, for friends</a>). While it is off, the
    app also sends nothing to Meta (see &ldquo;Noble's own ads&rdquo; below).</p>
 <p><strong>Ads.</strong> If you use Noble for free, you can choose to watch an ad from Google AdMob
-   to get extra energy. Noble only shows an ad when you ask for one.
+   to get extra energy or coins. Noble only shows an ad when you ask for one.
+   To have an ad ready, the app contacts Google's ad service when it starts and fetches ads
+   ahead of time, so Google can receive the information below even if you never watch an ad. It
+   does not do that for Noble Pro members, or if Apple tells the app that you are under 13. The
+   app also asks Google whether the law where you are requires a consent message. Where it does,
+   no ad is fetched before you have answered it.
+   Every ad request, for everyone, asks Google for ads suitable for teenagers.
    Google may collect information from your device to show and measure these ads, such as
-   your IP address (used for approximate location), device and app details, and how you
+   your IP address (used for approximate location), a number Apple gives your phone for our
+   apps, device and app details, and how you
    interact with the ad. See <a href="https://policies.google.com/technologies/partner-sites">how
    Google uses information from apps that use its services</a>. Where the law requires it
    (for example in the EU and UK), Noble asks for your consent first, and you can change
-   your choice later in Profile. If you allow tracking (see below), Google may also use your
+   your choice later in Profile &rarr; Settings. If you allow tracking (see below), Google may also use your
    device's advertising identifier for these ads. Noble never shares your account details,
    progress or answers with advertisers. Noble Pro members see no ads.</p>
 <p><strong>Noble's own ads.</strong> Noble advertises itself on Facebook and Instagram. To learn which of
    those ads bring in new learners, Noble uses two things:</p>
 <ul>
-  <li><strong>Apple's SKAdNetwork.</strong> When you first open Noble, the app tells Apple it was opened.
+  <li><strong>Apple's SKAdNetwork.</strong> When you first open Noble, the app tells Apple it was opened,
+      unless Apple tells the app that you are under 18.
       If you came from one of Noble's ads, Apple tells that ad network an install happened, without
       your name, account, device identifier or anything you do in Noble.</li>
   <li><strong>Meta's app events.</strong> Noble includes Meta's software development kit, which tells Meta
@@ -83,24 +99,146 @@ collects, how we use it, and the choices you have. By using Noble you agree to t
       (a Noble Pro subscription or a coin pack): which product, the price, the currency and the
       transaction number. This helps Meta show Noble's ads to people who are likely to enjoy it.
       It comes with basic device and app details (such as device model, operating system and app
-      version) and your IP address. It does not send your account details, payment card, lessons,
+      version) and your IP address. It also comes with a random number that Meta's kit makes for
+      this copy of the app the first time it runs and keeps on your phone. The kit does not run
+      before you have answered your iPhone's tracking question, while Noble waits for Apple as
+      described under &ldquo;Before Apple answers&rdquo;, or if Apple tells the app that you are
+      under 18. It does not send your account details, payment card, lessons,
       progress, answers or anything else you do in Noble. Wherever you live, turning off
-      <strong>Profile &rarr; Share Usage Data</strong> stops all of it. In the European Economic Area,
+      <strong>Profile &rarr; Settings &rarr; Share usage data</strong> stops all of it. In the European Economic Area,
       the UK and Switzerland, nothing is sent to Meta until you agree to sharing data for ads in the
       consent message, and it stops if you change that answer.</li>
 </ul>
 <p><strong>Tracking permission.</strong> When you open Noble for the first time, your iPhone asks
+   (unless Apple tells the app that you are under 18)
    whether Noble may track your activity across other companies' apps and websites (Apple's App
    Tracking Transparency). Only if you choose Allow does Noble give Meta (and Google, for the ads
    above) your device's advertising identifier, which lets them connect your install, trial or purchase to an ad you
    saw. If you choose Ask App Not to Track, the advertising identifier is never shared; Meta still
    receives the app events described above (in Europe, only if you agreed to them, and nowhere
-   while Share Usage Data is off), without that
+   while Share usage data is off), without that
    identifier, and uses them for limited, aggregated measurement. You can change this any
    time in your iPhone's Settings &rarr; Privacy &amp; Security &rarr; Tracking. Meta handles what it
    receives under <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</p>
 <p>Apart from the installs, app opens, trials and purchases Meta is told about, usage and crash
    data are used only to understand and improve Noble.</p>
+
+<h2 id="friends">Friends</h2>
+<p>Friends is an optional part of Noble for players who are 18 or over and have an account. It
+   starts in the United States. We store nothing from the list below before you tap
+   <strong>Start</strong>. Friends runs on Google Cloud, on servers in the United States.</p>
+<p><strong>What we store when you use friends:</strong></p>
+<ul>
+  <li>Your nickname, your crown, and the month you joined friends. Also an internal code, made from
+      your nickname and a few random digits, so that Noble can tell two players with the same nickname
+      apart. The app never shows it, but it is sent to the phones of your friends, of players you ask to
+      be friends, and of players who open your invite link.</li>
+  <li>Your streak and longest streak, your total XP, how many lessons you finished and how many
+      years of history they cover, your monthly medallions, your era seals, your last six finished lessons, and the lesson you are at. Also a list of the lessons you have finished and
+   the prizes you have won, so that nothing is told to your friends twice. They do not see this list.</li>
+  <li>For each day you use Noble: your XP, whether you learned, the lessons you finished and which of them
+      without a mistake, the prizes you won, and whether a streak freeze was used.</li>
+  <li>Posts Noble writes in your friends' feed when you finish a lesson, win a prize, reach a number of days
+      with a friend or share a sentence from a lesson, and the hearts you and others give.</li>
+  <li>Who your friends are, your friend streaks, who asked whom to be friends, the links you
+      invite with, and the news under your bell, such as a request or a nudge.</li>
+  <li>Who you blocked, and the reports you make.</li>
+  <li>Your choices for friends, your time zone, the country of your App Store account, how often you have reset your
+   progress, when you last changed your nickname, and counters that limit how often something can be done.</li>
+  <li>If you turn on notifications about friends: the address that Apple and Google use to reach Noble on your
+      phone, for up to five phones.</li>
+  <li>If you turn on <strong>People your friends know</strong>: up to ten players who share friends with you, and
+   which of your friends have this switch on, too, for a week.</li>
+  <li>A note that two players have already asked, blocked or reported each other.</li>
+</ul>
+<p><strong>What your friends see.</strong> The people you say yes to always see your nickname, crown,
+   streaks, total XP and the month you joined. With <strong>Lessons and prizes</strong> on,
+   they also see your lessons, the lesson you are at, your prizes, and your posts about them in the feed. If you turn it off, posts that are already in their feed
+   stay for up to 30 days. A sentence you share from a lesson is shown to your friends either way. With <strong>This
+   week's XP</strong> on, they see your XP for each of seven days. If you reach a number of
+   days with a friend, friends you both share see that, too. When you give a heart, your own friends can see
+   it was you. Everybody else only sees a number.</p>
+<p><strong>What others see before you say yes.</strong> With <strong>By your name</strong> on, everybody in friends
+   who searches for your nickname sees your nickname, crown and level. Somebody who opens your invite link
+   sees your nickname, crown, longest streak, the month you
+   joined and, with <strong>Lessons and prizes</strong> on, how many lessons and years of
+   history you finished. You can turn off <strong>By your name</strong>. Then
+   nobody finds you by your nickname. We count how often somebody searches, but do not keep what they type, unless they report or block a player who has changed the nickname since. For about a day we keep which players the last search showed, so that they can still be blocked or reported. If you ask somebody to be friends, they see your nickname
+   and crown.</p>
+<p><strong>What other players see.</strong> With <strong>Show my milestones to other players</strong> on, everybody in friends
+   can see your nickname, your crown and up to three recent milestones, such as a
+   30-day streak, with the day. The list is the same for everybody, with the newest day first. If one of two players
+   has blocked the other, neither of them sees the other there. A player who was reported is normally not in the list
+   until a person has looked at the report. Players can ask to be your friend from the list. The switch stands above <strong>Start</strong> and is on unless you turn it off. We show these
+   milestones for up to 14 days, and only when enough players take part. We may also show how many players learned today
+   or how many lessons were finished, as numbers without names.</p>
+<p><strong>People your friends know.</strong> This is off unless you turn it on. Then players who share at least
+   two friends with you can see your nickname and crown under &ldquo;You may know each other&rdquo; and ask to
+   be your friend, and you can see theirs. Both of you
+   and the friends in between must have turned it on. We never show through whom, or how many friends you
+   share. Turn it off, and you are gone from it right away.</p>
+<p><strong>Notifications about friends.</strong> These are off unless you turn them on. Our server then sends at most one
+   a day, for example when somebody wants to be your friend. It goes through Google (Firebase Cloud Messaging) and Apple,
+   and can contain the nickname of a friend or of somebody who wants to be one. If you turn them off, sign out or turn friends off, we
+   delete your phone's address.</p>
+<p><strong>What other players never see:</strong> your email address, your coins, your answers and your age.
+   Players cannot write to each other or send pictures in Noble. A nudge is one of three ready-made
+   sentences.</p>
+<p>You can change all of these switches at any time in <strong>Profile &rarr; Settings &rarr; Friends and
+   privacy</strong>.</p>
+<p><strong>Invite links and contacts.</strong> A link works for up to 14 days or 50 uses. If you open a
+   friend's link, it waits on your phone until you answer it, for up to 14 days. If you tap
+   <strong>Choose from contacts</strong>, your iPhone shows its own list, and Noble gets
+   only the one person you tap, so it can open a message to them for you to send. We do not store
+   that person or send them to our server, and Noble never reads your address book.</p>
+<p><strong>Reports.</strong> If you report somebody, we store who made the report, who it is about, the
+   reason you pick, the nickname and internal code at that time, the post if there is one, and the time. A person reads
+   every report. We do not tell the other player who reported them. If we take down a nickname, we also store it, for 180 days after the decision, so that the same account can't
+   take it again. We keep a report until it is decided, for 360 days at most, and for 180 days
+   after the decision. A note about which account was reported, and by which accounts, can stay longer: until a person
+   has decided, and for 180 days after that. If we end friends for an account, we keep a note about that for a year.</p>
+<p><strong>Blocks.</strong> If you block somebody, we store both account identifiers, who blocked whom and
+   when, and the nickname you saw, in some cases with its internal code, so that you can find them in your list. A person at Noble may
+   look at the nickname that was blocked. We do not tell the other player. A block stays until you undo it or one of the two accounts is deleted,
+   even if you turn friends off.</p>
+<p><strong>How long we keep the rest.</strong> Posts in the feed and the news under your bell are
+   kept for 30 days, hearts for up to 32 days, the notes about your days for 35 days, and milestones for 15 days.
+   A request nobody answers ends after 30 days. When a friendship ends, or somebody says no to a request, a note with the two
+   account identifiers stays for 30 days. That two players have asked, blocked or reported each other
+   stays noted with the two account identifiers until one of the two accounts is deleted, so that Noble never suggests
+   one to the other again. If you change your nickname and get a new internal code,
+   the old one is held for 90 days. The rest stays for as long as friends is on. When a time runs out,
+   Google deletes the entry by itself, usually within a day. Our server also keeps a log of
+   what it did and what went wrong. It can contain account identifiers and is kept for a limited
+   time.</p>
+<p><strong>Turning friends off.</strong> With <strong>Turn friends off</strong> in <strong>Friends and privacy</strong>, nobody
+   sees you anymore, and your posts, hearts, day notes and friend streaks are deleted. For
+   30 days we keep your list of friends, nickname, internal code, the month you joined, your choices, your time zone and the
+   country of your App Store account, in case you come back. After that, they are deleted, too.</p>
+<p><strong>Reset all progress</strong> keeps your friends but erases the numbers friends see and ends your friend streaks. The list of lessons and
+   prizes already told, and the length of your last and longest streak with a friend, stay.
+   Posts that are already in your friends' feeds stay for up to 30 days.</p>
+
+<h2 id="age-for-friends">Your age, for friends</h2>
+<p>Friends is only for players who are 18 or over. If Apple has told the app that you are, Noble
+   does not ask. Otherwise, it asks for the month and year you were born before you can turn on
+   friends. Your phone works out whether you are under 13, under 18, or 18 or over, and does not keep
+   the month and year. It keeps only that group, the month in which you answered and, if you
+   are 18 or over, which account said so. This stays on your phone. We never receive it, and we share it with
+   nobody. Like your progress, it can be part of your own backup of your iPhone. All our server knows
+   is that you turned on friends.</p>
+<p>If you are 18 or over, your phone forgets the answer when you sign out, reset your progress or
+   delete your account. If you say you are under 18, the answer stays on your phone and friends stays closed there.
+   Noble may ask you again after a year.</p>
+<p>If you say you are under 18, that phone also sends nothing to Meta from then on, does not ask to track you, does
+   not offer ads for extra coins, and shows what is inside the chests you earn before you open them. If you say
+   you are under 13, it also shows no ads, collects no new app usage data and offers no
+   coin packs. You keep your account and your progress.</p>
+<p>If friends is already on for your account from another phone, your friends can still see you until you turn
+   it off. You can do that on either phone. If Apple tells the app later that you are under 18,
+   Noble turns friends off by itself and deletes your friends data from our server. Some things stay: blocks, the
+   note about whom Noble never suggests, reports, your internal code for 90 days, and notes about ended friendships
+   for 30 days.</p>
 
 <h2>How we use your information</h2>
 <ul>
@@ -112,8 +250,12 @@ collects, how we use it, and the choices you have. By using Noble you agree to t
   <li>To understand how Noble is used (for example, where people stop during a lesson)
       so we can improve lessons and features.</li>
   <li>To find and fix crashes and bugs.</li>
+  <li>To run friends for players who turn it on: to show friends to each other, count friend
+      streaks, and help players with few friends find more.</li>
+  <li>To keep friends safe: to check nicknames, act on reports, and keep players apart after a
+      block.</li>
   <li>To send the local reminder notifications you opt into (these are scheduled on your
-      device; we do not operate a remote push server).</li>
+      device). Only if you turn on notifications about friends, our server sends those.</li>
 </ul>
 
 <h2>How your information is stored and shared</h2>
@@ -122,10 +264,12 @@ collects, how we use it, and the choices you have. By using Noble you agree to t
    narration and some lists from Google's Cloud Storage, so Google sees your phone's IP address
    when it does. Usage data is collected with Google Analytics for Firebase and crash reports with Firebase
    Crashlytics.
-   We share information only with the service providers needed to run Noble:</p>
+   If you turn on friends, other players see what the section <a href="#friends">Friends</a> describes. Apart from that, we share information only with the service providers needed to run Noble:</p>
 <ul>
-  <li><strong>Google Firebase</strong>: data storage, authentication, app usage analytics
-      (Google Analytics for Firebase), and crash reporting (Firebase Crashlytics). See
+  <li><strong>Google Firebase</strong>: data storage, authentication, running friends, notifications about friends, app usage analytics
+      (Google Analytics for Firebase), crash reporting (Firebase Crashlytics), and checking that
+      requests come from the real app (Firebase App Check). For that check your phone sends Google
+      a proof from Apple that Noble is genuine, without your name or account. See
       <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</li>
   <li><strong>Apple</strong> and <strong>Google</strong>: to authenticate your sign-in.</li>
   <li><strong>Apple</strong>: to process payments through the App Store.</li>
@@ -147,27 +291,94 @@ collects, how we use it, and the choices you have. By using Noble you agree to t
    preferences</a>. We also use Google Analytics to count visits to this website
    and taps on the App Store button, and to see which link people came from. The website uses no
    other trackers.</p>
+<p>The page that opens from a friend's invite link (noble-app.com/i) uses neither the Meta Pixel nor
+   Google Analytics. The letters at the end of the link stand for the player who invited you.
+   They stay in your browser and are not sent to the website. As with every website, the company that hosts it, GitHub, sees
+   your IP address.</p>
 
 <h2>Deleting your account and data</h2>
 <p>You can permanently delete your account at any time from within the app:
-   <strong>Profile &rarr; Delete Account</strong>. This removes your account and its
+   <strong>Profile &rarr; Settings &rarr; Delete account</strong>. This removes your account and its
    associated data (your authentication record and your stored progress and preferences),
-   gives the app a new analytics identifier with nothing linking it to the old one,
-   and revokes the Sign in with Apple token where applicable. You may also email us at
+   gives the app a new random analytics identifier with nothing in the app usage data linking
+   it to the old one, and revokes the Sign in with Apple token where applicable. If you use Noble as a guest,
+   your progress and preferences are deleted in the same way, but a record with only your random
+   account identifier and the dates it was made and last used can stay behind. You may also email us at
    the address below to request deletion.</p>
+<p><strong>If you used friends,</strong> deleting your account also takes you out of your friends' lists and feeds
+   and deletes your nickname, crown, posts, hearts, milestones, friend streaks and list of
+   friends, and the reports about you. This starts right away, and the last entries with your account identifier are
+   deleted about an hour later. Some things stay longer. Your internal code, which is made from your nickname, is held for 90 days so that nobody
+   else gets it. It is no longer connected to an account.
+   A note that a friendship ended, with the two account identifiers, stays for 30 days.
+   Reports you made about others are kept as described above, but no longer say who made them.</p>
 
 <h2>Data retention</h2>
-<p>We keep your data for as long as your account exists. When you delete your account,
-   the associated data is removed as described above. App usage data linked to a person
+<p>We keep your data for as long as your account exists. Deleting the app does not delete your
+   account or the data saved with it, even if you use Noble as a guest. To delete them, use
+   Delete account before you delete the app. When you delete your account,
+   the associated data is removed as described above. Copies can remain in our daily backups
+   for up to 7 days after that, and are then deleted. App usage data linked to a person
    is kept for up to 14 months in Google Analytics; crash reports are kept for 90 days.
    Copies of app usage data and crash reports that we keep in Google BigQuery, and read on
    our own computer, to see how Noble is used and what goes wrong are kept until we no
-   longer need them for that.</p>
+   longer need them for that. How long we keep friends data is described under <a href="#friends">Friends</a>. App usage data and crash reports we received before you deleted
+   your account are not deleted with it. They are kept for the times given here. If you want them
+   deleted too, email us before you delete your account, so that we can find them.</p>
 
-<h2>Children</h2>
-<p>Noble is not directed to children under 13, and we do not knowingly collect personal
-   information from children under 13. If you believe a child has provided us
-   information, contact us and we will delete it.</p>
+<h2>Children and teenagers</h2>
+<p>Noble is not directed to children under 13. Where the law requires it and your iPhone can
+   answer (iOS 26.2 or later), Noble asks Apple for your age group when the app starts (for
+   example under 13, or 13 to 15). Apple never gives us a date of birth. We use the answer
+   only to decide which parts of the app may run. It stays in the app's memory until the app
+   closes. Apart from the note described below and your own answer for friends, which stays on your phone, we do not store your age group, and we never
+   send it anywhere or share it with anyone.</p>
+<p><strong>Friends.</strong> Nobody under 18 can turn on friends. How Noble asks is described under
+   <a href="#age-for-friends">Your age, for friends</a>.</p>
+<p><strong>Under 13.</strong> If Apple tells the app that you are under 13, Noble shows no
+   ads, collects no new app usage data, sends nothing to Meta, offers you no coin packs and
+   does not ask you for an account, a name or an email address. Lessons, streaks and coins
+   keep working.</p>
+<p>You cannot create an account then, but you can sign in to one you already have. To find
+   out whether you have one, Google Firebase has to check your sign-in with Apple or Google.
+   If there is no Noble account yet, that check creates one with what the sign-in contains,
+   such as your name and email address, and the app deletes it again right away. If that
+   fails, for example because the connection drops, the app tries again. In rare
+   cases that account stays behind, without any progress but with what the sign-in contained.
+   Email us and we will delete it.</p>
+<p>If you are new to Noble, you get no account identifier. Your progress stays only on your
+   phone and is gone if the app is deleted. The app keeps a note on your phone that your
+   progress stays there. Only players under 13 have this note, and Noble goes by it when
+   Apple gives no age group. We never receive it. Like your progress, it can be part of your
+   own backup of your iPhone. If you already had an account or used Noble as a guest, you
+   keep it, and your progress is still saved with it. If you used Noble as a guest and set up a
+   new iPhone from a backup, you get a new account identifier in place of the old one.</p>
+<p>If something in the app fails, we still get a crash report. Google's crash reporting also
+   notes that the app was opened. Both come with your device model, iOS version and a random
+   number for this copy of the app, but not your account, the screen or the lesson. Your
+   phone also sends Google the proof that Noble is genuine, as every phone does.</p>
+<p><strong>13 to 17.</strong> If Apple tells the app that you are 13 to 17, Noble sends nothing to Meta, does not
+   ask to track you and does not offer ads for extra coins.</p>
+<p><strong>Under 18.</strong> If Apple tells the app that you are under 18, the chests you earn
+   from quests and in a timed event show what is inside before you open them.</p>
+<p><strong>Before Apple answers.</strong> When Noble starts, it first asks your iPhone
+   whether the law applies to you. Ads, app usage data and Meta wait for that, for up to 5
+   seconds. If the law applies to you, all three are off until Apple has given your age
+   group or the request has failed, however long that takes, even if they had already
+   started because your iPhone took longer than 5 seconds. During that time, Noble also
+   makes no account identifier for you and keeps no new account. If you sign in with Apple or
+   Google then, the check described under &ldquo;Under 13&rdquo; can run for you too, and an
+   account it creates is deleted again right away.</p>
+<p><strong>No answer.</strong> If the request fails, or your age group is not shared with
+   Noble, all three run as for everyone else. After a failed request, Noble asks once more
+   when you come back to the app, and again the next time the app starts. For a player under
+   13 whose progress stays only on the phone, ads, app usage data and Meta stay off until
+   Apple says that they are 13 or older, or they sign in to an account they already have. A
+   trip to a place where the law does not apply changes nothing. If Apple tells the app, at
+   two starts in a row, that this player is 13 or older, they get an account identifier, and
+   their progress is saved with it.</p>
+<p>If you believe a child under 13 has given us personal information, contact us and we will
+   delete it.</p>
 
 <h2>Security</h2>
 <p>We use reasonable technical measures to protect your information. No method of
