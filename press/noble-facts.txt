@@ -1,0 +1,54 @@
+NOBLE, PRESS KIT
+Facts as of January 2027, version 2.1.
+Everything here is free to use in articles about Noble.
+
+IN ONE SENTENCE
+Noble is an iPhone app that tells world history as short illustrated lessons, in the right order, from the first cities in Sumer to the fall of the Berlin Wall.
+
+IN ONE PARAGRAPH
+Noble puts 134 lessons on one timeline, from Sumer to the fall of the Berlin Wall. Each lesson is a story in plain English, with paintings, a map that switches between then and today, and five quick questions after every part. Players collect pictures and 3D models of museum pieces, put together a crown of their own and travel six historical roads, for example with Marco Polo to Xanadu. Eleven lessons are free for good. Noble Pro opens the rest for $59.99 a year.
+
+FACTS
+Name: Noble. In the App Store: Noble: Learn World History
+For: iPhone, iOS 16 or later
+Language: English
+Lessons: 134 in 5 eras, 11 of them free
+Paintings: more than 1,200
+Quick questions: more than 4,300
+Maps: 134
+Museum pieces: 218, of which 108 in 3D, from more than 70 museums and collections
+Read aloud: 43 lessons
+Price: free to start. Noble Pro is $59.99 a year, $19.99 every three months or $9.99 a month in the US
+Age rating: 13+ in the US
+Website: noble-app.com
+Contact: noble-app.com/support
+
+PICTURES
+noble-icon.png: the icon, 1024 pixels
+noble/noble-waving.png: Noble, waving
+noble/noble-reading.png: Noble, reading
+Please don’t dress Noble up, tilt it or change its color.
+
+screens/noble-screen-timeline.jpg: The timeline
+screens/noble-screen-timeline-dark.jpg: The timeline, dark
+screens/noble-screen-lesson.jpg: The cover of a lesson
+screens/noble-screen-story-giza.jpg: A story page, Giza
+screens/noble-screen-story-venice.jpg: A story page, Venice
+screens/noble-screen-name-card.jpg: A name, explained
+screens/noble-screen-map-rome.jpg: Map of Rome, 14 CE
+screens/noble-screen-map-mongolia.jpg: Map of Mongolia, 1220
+screens/noble-screen-fork.jpg: The fork in the road
+screens/noble-screen-question.jpg: A quick question
+screens/noble-screen-streak.jpg: The streak
+screens/noble-screen-crown.jpg: A crown of your own
+With the two maps please name: Historical borders: Cliopatria, Seshat Global History Databank, CC BY 4.0, simplified and corrected. Land and rivers: Natural Earth.
+
+paintings/noble-painting-mesopotamia-sumer.jpg: Mesopotamia & Sumer, c. 4000 to 2300 BCE
+paintings/noble-painting-old-kingdom-pyramids.jpg: Old Kingdom & Pyramids, c. 2686 to 2181 BCE
+paintings/noble-painting-babylonian-empire.jpg: Babylonian Empire, c. 1792 to 539 BCE
+paintings/noble-painting-pax-romana.jpg: Pax Romana, 14 to 180 CE
+paintings/noble-painting-viking-expansion.jpg: Viking Expansion, 793 to 1066
+paintings/noble-painting-pax-mongolica.jpg: Pax Mongolica, c. 1250 to 1368
+paintings/noble-painting-renaissance-art.jpg: Renaissance Art, c. 1400 to 1550
+paintings/noble-painting-circumnavigation.jpg: Circumnavigation, 1519 to 1580
+The paintings are illustrations made for Noble. They show how a moment may have looked.
